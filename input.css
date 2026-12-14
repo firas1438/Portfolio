@@ -1,0 +1,80 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sorts+Mill+Goudy:ital@0;1&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", sans-serif;
+  --font-mono: "Sorts Mill Goudy", monospace;
+  --color-accent: #8a765a;
+  --color-accent-hover: #716047;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply bg-white text-gray-800 antialiased text-sm;
+  }
+
+  button {
+    @apply cursor-pointer;
+  }
+}
+
+@layer components {
+  #site-navbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+  }
+
+  #site-navbar > div {
+    height: 60px;
+  }
+
+  #site-navbar .mobile-menu-toggle {
+    display: none;
+  }
+
+  #site-navbar .mobile-menu {
+    display: block;
+  }
+
+  @media (max-width: 870px) {
+    #site-navbar .mobile-menu-toggle {
+      display: inline-flex;
+    }
+
+    #site-navbar .mobile-menu {
+      display: none;
+      position: absolute;
+      top: 100%;
+      right: 0;
+      left: 0;
+      padding: 0.5rem 1rem 1rem;
+      background: #fff;
+      border-bottom: 1px solid #e5e7eb;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    #site-navbar .mobile-menu.is-open {
+      display: block;
+    }
+
+    #site-navbar .mobile-menu ul {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0;
+    }
+
+    #site-navbar .mobile-menu li {
+      width: 100%;
+    }
+
+    #site-navbar .mobile-menu a {
+      display: block;
+      padding: 0.75rem 0.5rem;
+    }
+  }
+}

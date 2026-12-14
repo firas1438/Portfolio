@@ -1,0 +1,296 @@
+<section id="projects"
+    class="flex flex-col md:flex-row items-center justify-center md:items-start gap-8 w-full max-w-7xl mx-auto mt-28">
+    <h2 class="text-xl text-center md:text-left md:text-lg font-medium w-full md:max-w-42">Projects</h2>
+    <div class="w-full md:flex-1">
+        <div id="project-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 w-full">
+            <article data-project-card
+                class="hover:-translate-y-0.5 transition duration-300 flex h-full w-full flex-col border border-gray-200 rounded-xl">
+                <img class="rounded-t-xl h-42 w-full object-cover" alt="Static Website CI/CD Pipeline project thumbnail"
+                    width="300" height="170" src="./assets/thumbnails/project-1.png" />
+                <div class="flex flex-1 flex-col p-4">
+                    <p class="text-accent text-xs font-medium">Cloud &amp; DevOps</p>
+                    <h3 class="text-base font-medium mt-1">Static Website CI/CD Pipeline</h3>
+                    <p class="text-gray-500 mt-1 mb-3">This project automates deployment of a static website to AWS EC2
+                        through GitLab CI/CD. Nginx serves the site, while SSH secures deployments and GitLab CI/CD
+                        variables keep credentials out of the pipeline configuration.</p>
+                    <div class="flex flex-wrap gap-1">
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">HTML</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">CSS</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">JavaScript</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">GitLab
+                            CI/CD</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">AWS
+                            EC2</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Nginx</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">SSH</span>
+                    </div>
+                </div>
+            </article>
+            <article data-project-card
+                class="hover:-translate-y-0.5 transition duration-300 flex h-full w-full flex-col border border-gray-200 rounded-xl">
+                <img class="rounded-t-xl h-42 w-full object-cover"
+                    alt="Containerized Application CI/CD project thumbnail" width="300" height="170"
+                    src="./assets/thumbnails/project-2.png" />
+                <div class="flex flex-1 flex-col p-4">
+                    <p class="text-accent text-xs font-medium">Cloud &amp; DevOps</p>
+                    <h3 class="text-base font-medium mt-1">Containerized Application CI/CD</h3>
+                    <p class="text-gray-500 mt-1 mb-3">GitHub Actions handles the build, tests, and deployment, with
+                        SonarQube checking code quality along the way. Versioned Docker images are published to Docker
+                        Hub, then pulled by the OVHcloud VPS and run with Docker Compose behind Nginx.</p>
+                    <div class="flex flex-wrap gap-1">
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Next.js</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">SpringBoot</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">PostgreSQL</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">GitHub
+                            Actions</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Docker</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">SonarQube</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Nginx</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">OVHcloud</span>
+                    </div>
+                </div>
+            </article>
+            <article data-project-card
+                class="hover:-translate-y-0.5 transition duration-300 flex h-full w-full flex-col border border-gray-200 rounded-xl">
+                <img class="rounded-t-xl h-42 w-full object-cover" alt="Automated AWS Infrastructure project thumbnail"
+                    width="300" height="170" src="./assets/thumbnails/project-3.png" />
+                <div class="flex flex-1 flex-col p-4">
+                    <p class="text-accent text-xs font-medium">Cloud &amp; DevOps</p>
+                    <h3 class="text-base font-medium mt-1">Automated AWS Infrastructure</h3>
+                    <p class="text-gray-500 mt-1 mb-3">The platform recommends a technology stack based on a project's
+                        requirements, then provisions the infrastructure on AWS. Reusable Terraform modules and Ansible
+                        playbooks configure a multi-AZ environment designed for availability.</p>
+                    <div class="flex flex-wrap gap-1">
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">React</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">NestJS</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">PostgreSQL</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Docker</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Terraform</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Ansible</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">AWS</span>
+                    </div>
+                </div>
+            </article>
+            <article data-project-card
+                class="hover:-translate-y-0.5 transition duration-300 flex h-full w-full flex-col border border-gray-200 rounded-xl">
+                <img class="rounded-t-xl h-42 w-full object-cover"
+                    alt="Monitoring and Alerting Dashboard project thumbnail" width="300" height="170"
+                    src="./assets/thumbnails/project-4.png" />
+                <div class="flex flex-1 flex-col p-4">
+                    <p class="text-accent text-xs font-medium">Cloud &amp; DevOps</p>
+                    <h3 class="text-base font-medium mt-1">Monitoring &amp; Alerting Dashboard</h3>
+                    <p class="text-gray-500 mt-1 mb-3">Prometheus and Node Exporter collect system metrics from the host
+                        machine, which are visualized in Grafana dashboards. Alert rules send Alertmanager notifications
+                        to Slack to help identify and respond to resource issues.</p>
+                    <div class="flex flex-wrap gap-1">
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Prometheus</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Grafana</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Docker
+                            Compose</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Alertmanager</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Slack</span>
+                    </div>
+                </div>
+            </article>
+            <article data-project-card
+                class="hover:-translate-y-0.5 transition duration-300 flex h-full w-full flex-col border border-gray-200 rounded-xl">
+                <img class="rounded-t-xl h-42 w-full object-cover" alt="Monument Discovery Platform project thumbnail"
+                    width="300" height="170" src="./assets/thumbnails/project-5.png" />
+                <div class="flex flex-1 flex-col p-4">
+                    <p class="text-accent text-xs font-medium">Applied AI</p>
+                    <h3 class="text-base font-medium mt-1">Monument Discovery Platform</h3>
+                    <p class="text-gray-500 mt-1 mb-3">Users can discover Tunisian monuments with image recognition,
+                        create personalized trip plans, and listen to narrated histories. The recognition model uses
+                        EfficientNetB0 fine-tuned on images of Tunisian landmarks.</p>
+                    <div class="flex flex-wrap gap-1">
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">React</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">FastAPI</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Computer
+                            Vision</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Gemini</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Google
+                            Cloud TTS</span>
+                    </div>
+                </div>
+            </article>
+            <article data-project-card
+                class="hover:-translate-y-0.5 transition duration-300 flex h-full w-full flex-col border border-gray-200 rounded-xl">
+                <img class="rounded-t-xl h-42 w-full object-cover"
+                    alt="Entrepreneurship Support Platform project thumbnail" width="300" height="170"
+                    src="./assets/thumbnails/project-6.png" />
+                <div class="flex flex-1 flex-col p-4">
+                    <p class="text-accent text-xs font-medium">Applied AI</p>
+                    <h3 class="text-base font-medium mt-1">Entrepreneurship Support Platform</h3>
+                    <p class="text-gray-500 mt-1 mb-3">This RAG-based assistant supports legal questions, market
+                        research, and feasibility studies by grounding responses in official sources. Multilingual
+                        embeddings support retrieval, and a locally run language model generates answers with privacy in
+                        mind.</p>
+                    <div class="flex flex-wrap gap-1">
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Next.js</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">FastAPI</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">RAG</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">LangChain</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">ChromaDB</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Ollama</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Gemma
+                            3</span>
+                    </div>
+                </div>
+            </article>
+            <article data-project-card hidden
+                class="hover:-translate-y-0.5 transition duration-300 flex h-full w-full flex-col border border-gray-200 rounded-xl">
+                <img class="rounded-t-xl h-42 w-full object-cover"
+                    alt="Arabic Text Emotion Recognition project thumbnail" width="300" height="170"
+                    src="./assets/thumbnails/project-7.png" />
+                <div class="flex flex-1 flex-col p-4">
+                    <p class="text-accent text-xs font-medium">Applied AI</p>
+                    <h3 class="text-base font-medium mt-1">Arabic Text Emotion Recognition</h3>
+                    <p class="text-gray-500 mt-1 mb-3">A fine-tuned MARBERT model classifies Arabic text into six
+                        emotion categories. Training data was gathered from multiple datasets, then cleaned and
+                        linguistically preprocessed to better handle the characteristics of Arabic text.</p>
+                    <div class="flex flex-wrap gap-1">
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Python</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">PyTorch</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Hugging
+                            Face</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">MARBERT</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">CamelTools</span>
+                    </div>
+                </div>
+            </article>
+            <article data-project-card hidden
+                class="hover:-translate-y-0.5 transition duration-300 flex h-full w-full flex-col border border-gray-200 rounded-xl">
+                <img class="rounded-t-xl h-42 w-full object-cover"
+                    alt="University Exam Management System project thumbnail" width="300" height="170"
+                    src="./assets/thumbnails/project-8.png" />
+                <div class="flex flex-1 flex-col p-4">
+                    <p class="text-accent text-xs font-medium">Software Development</p>
+                    <h3 class="text-base font-medium mt-1">University Exam Management System</h3>
+                    <p class="text-gray-500 mt-1 mb-3">The system simplifies university exam planning by coordinating
+                        schedules for rooms, classes, and proctors. Role-based access, email notifications, and session
+                        history support administrators throughout the scheduling and review process.</p>
+                    <div class="flex flex-wrap gap-1">
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Next.js</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Express.js</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">MySQL</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Recharts</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">JWT
+                            Auth</span>
+                    </div>
+                </div>
+            </article>
+            <article data-project-card hidden
+                class="hover:-translate-y-0.5 transition duration-300 flex h-full w-full flex-col border border-gray-200 rounded-xl">
+                <img class="rounded-t-xl h-42 w-full object-cover" alt="Task Management Platform project thumbnail"
+                    width="300" height="170" src="./assets/thumbnails/project-9.png" />
+                <div class="flex flex-1 flex-col p-4">
+                    <p class="text-accent text-xs font-medium">Software Development</p>
+                    <h3 class="text-base font-medium mt-1">Task Management Platform</h3>
+                    <p class="text-gray-500 mt-1 mb-3">A task-management application with secure JWT-based
+                        authentication that stores access and refresh tokens in HTTP-only cookies. Docker and GitHub
+                        Actions automate its build, tests, and deployment workflow.</p>
+                    <div class="flex flex-wrap gap-1">
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Next.js</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Express.js</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">MySQL</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Docker</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">GitHub
+                            Actions</span>
+                    </div>
+                </div>
+            </article>
+            <article data-project-card hidden
+                class="hover:-translate-y-0.5 transition duration-300 flex h-full w-full flex-col border border-gray-200 rounded-xl">
+                <img class="rounded-t-xl h-42 w-full object-cover" alt="News and Market Analysis ETL project thumbnail"
+                    width="300" height="170" src="./assets/thumbnails/project-10.png" />
+                <div class="flex flex-1 flex-col p-4">
+                    <p class="text-accent text-xs font-medium">Data Engineering</p>
+                    <h3 class="text-base font-medium mt-1">News &amp; Market Analysis ETL</h3>
+                    <p class="text-gray-500 mt-1 mb-3">This data pipeline ingests batch and real-time news and market
+                        data for Bitcoin, oil, and gold. PySpark organizes processing into Bronze, Silver, and Gold
+                        layers, while PostgreSQL stores analytics for exploration in a Streamlit dashboard.</p>
+                    <div class="flex flex-wrap gap-1">
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Python</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Kafka</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">PySpark</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">MinIO</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">PostgreSQL</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Prefect</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Docker</span>
+                        <span
+                            class="rounded-full border border-gray-200 bg-white px-2 py-1 text-[10px] text-gray-600">Streamlit</span>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <nav aria-label="Project pagination" class="flex items-center justify-center gap-4 w-full mt-8">
+            <button type="button" data-project-previous
+                class="border border-gray-400 hover:bg-gray-100/70 px-4 py-2 rounded-lg disabled:opacity-50 disabled:cursor-not-allowed"
+                disabled>Previous</button>
+            <span data-project-page aria-live="polite" class="text-sm text-gray-500">Page 1 of 2</span>
+            <button type="button" data-project-next
+                class="border border-gray-400 hover:bg-gray-100/70 px-4 py-2 rounded-lg disabled:opacity-50 disabled:cursor-not-allowed">Next</button>
+        </nav>
+    </div>
+</section>
